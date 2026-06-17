@@ -1,0 +1,13 @@
+
+package com.example.firstapp.data.repository
+
+import android.content.Context
+
+import androidx.datastore.preferences.preferencesDataStore
+
+
+
+val Context.userPrefsDataStore by preferencesDataStore(name = "user_prefs")
+
+
+val Context.authPrefsDataStore by preferencesDataStore(name = "auth_prefs")

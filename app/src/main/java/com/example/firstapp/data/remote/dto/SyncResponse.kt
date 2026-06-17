@@ -1,0 +1,1 @@
+data class SyncResponse(val message: String)

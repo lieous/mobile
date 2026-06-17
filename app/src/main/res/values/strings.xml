@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Health Ecosystem</string>
+    <!-- ВСТАВЬТЕ СЮДА ТОТ ЖЕ САМЫЙ WEB CLIENT ID -->
+    <string name="default_web_client_id">332550173809-cltd0oui7vav3673kbkph8n0cu61hckf.apps.googleusercontent.com</string>
+</resources>
